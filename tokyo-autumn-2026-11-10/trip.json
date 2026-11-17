@@ -1282,6 +1282,13 @@
         "twd": 1042,
         "note": "成田機場區域加價，已支付；依固定匯率 ¥4.8 = NT$1 換算為 NT$1,042",
         "category": "transport"
+      },
+      {
+        "label": "11/12 小作午餐",
+        "status": "confirmed",
+        "twd": 1432,
+        "note": "小作午餐；你先前更正為實付 NT$1,432",
+        "category": "food"
       }
     ],
     "notes": [
