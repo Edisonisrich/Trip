@@ -1289,6 +1289,14 @@
         "twd": 1432,
         "note": "小作午餐；你先前更正為實付 NT$1,432",
         "category": "food"
+      },
+      {
+        "label": "11/13 晚間藥妝",
+        "status": "confirmed",
+        "foreign": "¥37,271",
+        "twd": 7765,
+        "note": "11/13 晚間藥妝購物；依固定匯率 ¥4.8 = NT$1 換算為 NT$7,765",
+        "category": "shopping"
       }
     ],
     "notes": [
