@@ -269,7 +269,7 @@
     }));
   }
 
-  fetch('./trip.json?v=20270331-v1',{cache:'no-store'})
+  fetch('./trip.json?v=20270331-hero-v4',{cache:'no-store'})
     .then(r=>{if(!r.ok) throw new Error('HTTP '+r.status); return r.json();})
     .then(render)
     .catch(err=>{
