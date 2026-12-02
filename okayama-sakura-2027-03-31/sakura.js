@@ -1,5 +1,58 @@
 (() => {
   const $ = (s, root=document) => root.querySelector(s);
+  const lang = new URLSearchParams(location.search).get('lang') === 'ko' ? 'ko' : 'zh-Hant';
+  const ko = lang === 'ko';
+  const translations = window.SAKURA_KO || {data:{},ui:{}};
+  const ui = translations.ui || {};
+  const t = s => ko && Object.prototype.hasOwnProperty.call(ui,s) ? ui[s] : s;
+  const uiKeys = Object.keys(ui).sort((a,b)=>b.length-a.length);
+  const translateUI = s => {
+    if(!ko || !s) return s;
+    let result = '';
+    for(let i=0;i<s.length;){
+      const match=uiKeys.find(k=>s.startsWith(k,i));
+      if(match){result+=ui[match];i+=match.length;}
+      else {result+=s[i];i++;}
+    }
+    return result;
+  };
+  const translateData = (v,key='') => {
+    if (!ko || ['address','destination','url','source'].includes(key)) return v;
+    if (typeof v === 'string') return Object.prototype.hasOwnProperty.call(translations.data,v) ? translations.data[v] : (key==='type'?t(v):v);
+    if (Array.isArray(v)) return v.map(x=>translateData(x,key));
+    if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k,x])=>[k,translateData(x,k)]));
+    return v;
+  };
+  document.documentElement.lang = lang;
+  const withLang = (href,target=lang) => {
+    const u = new URL(href, location.href);
+    if(target === 'ko') u.searchParams.set('lang','ko');
+    else u.searchParams.delete('lang');
+    return u.pathname+u.search+u.hash;
+  };
+  document.querySelectorAll('[data-lang]').forEach(a=>{
+    a.href=withLang(location.href,a.dataset.lang);
+    if(a.dataset.lang===lang) a.setAttribute('aria-current','true');
+    else a.removeAttribute('aria-current');
+  });
+  const localizeText = root => {
+    if(!ko || !root) return;
+    const walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);
+    let n;
+    while((n=walker.nextNode())){
+      if(!n.parentElement || n.parentElement.closest('script,style,[data-lang],.dest > b,.dest > span,.hero-credit')) continue;
+      n.nodeValue=translateUI(n.nodeValue);
+    }
+  };
+  const preserveLanguage = () => {
+    if(!ko) return;
+    document.querySelectorAll('#summary a,#daynav a,#days a,#bottom a').forEach(a=>{
+      const href=a.getAttribute('href');
+      if(href && (href==='./' || href.startsWith('?'))) a.href=withLang(href);
+    });
+  };
+  localizeText(document.body);
+
   const esc = (v='') => String(v).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
   const maps = q => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q);
   const money = n => 'NT' + String.fromCharCode(36) + Math.round(Number(n)||0).toLocaleString('zh-TW');
@@ -111,7 +164,8 @@
     const other=otherParts.length?'<a href="?view=cost#cost-other">其他 '+otherParts.join(' + ')+'</a>':'';
     return cards+'<div class="cost-summary-footer"><a href="?view=cost">已換算台幣合計 <b>'+(all.length?money(total):'待提供')+'</b></a>'+other+'</div>';
   }
-  function render(data){
+  function render(rawData){
+    const data = translateData(rawData);
     document.title = data.title + '｜Trip';
     $('#trip-title').textContent = data.title;
     const metaLine = [data.dateLabel, data.durationLabel, data.partyLabel].filter(Boolean).join('｜');
@@ -196,6 +250,8 @@
       '<a class="nav '+(view==='cost'?'active':'')+'" href="?view=cost"><b>$</b>費用</a>' +
       '<a class="nav '+(view==='info'?'active':'')+'" href="?view=info"><b>◎</b>資訊</a>';
 
+    localizeText(document.body);
+    preserveLanguage();
     const loading = $('#loading');
     if (loading) loading.remove();
 
@@ -205,10 +261,10 @@
       try{
         await navigator.clipboard.writeText(value);
         const old=btn.textContent;
-        btn.textContent='已複製 ✓';
+        btn.textContent=t('已複製 ✓');
         setTimeout(()=>btn.textContent=old,1200);
       } catch(e) {
-        window.prompt('請複製：',value);
+        window.prompt(t('請複製：'),value);
       }
     }));
   }
@@ -220,7 +276,7 @@
       const loading = $('#loading');
       if (loading) {
         loading.className='error';
-        loading.textContent='行程資料載入失敗，請重新整理頁面。 '+err.message;
+        loading.textContent=t('行程資料載入失敗，請重新整理頁面。')+' '+err.message;
       }
     });
 })();
