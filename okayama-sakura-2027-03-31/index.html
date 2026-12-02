@@ -8,21 +8,28 @@
 <title>賞櫻孝親之旅｜Trip</title>
 <link rel="stylesheet" href="../app/trip.css?v=19">
 <link rel="stylesheet" href="./sakura.css?v=7">
-<style id="hero-repair-v7">
+<style id="hero-repair-v8">
 /* Render the photograph in normal layout, independent of itinerary JS and legacy background layers. */
 header.hero.hero-redesign {position:relative!important;isolation:isolate;background:#263d37!important}
 header.hero.hero-redesign::before,header.hero.hero-redesign::after {content:none!important;display:none!important}
 header.hero.hero-redesign .shell {position:relative!important;z-index:1!important;max-width:none!important;padding:0!important}
-header.hero.hero-redesign .hero-card {display:grid!important;grid-template:1fr / 1fr!important;position:relative!important;isolation:isolate!important;overflow:hidden!important;height:clamp(480px,70vh,720px)!important;min-height:0!important;background:#263d37!important}
-header.hero.hero-redesign .hero-card > img.hero-photo {position:relative!important;inset:auto!important;grid-area:1/1!important;display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;max-width:none!important;object-fit:contain!important;object-position:center 48%!important;opacity:1!important;visibility:visible!important;z-index:0!important}
+header.hero.hero-redesign .hero-card {display:grid!important;grid-template:1fr / 1fr!important;position:relative!important;isolation:isolate!important;overflow:hidden!important;height:clamp(480px,78vh,820px)!important;min-height:0!important;background:#263d37!important}
+header.hero.hero-redesign .hero-card > img.hero-photo {position:relative!important;inset:auto!important;grid-area:1/1!important;display:block!important;width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;max-width:none!important;object-fit:cover!important;object-position:center 48%!important;opacity:1!important;visibility:visible!important;z-index:0!important}
 header.hero.hero-redesign .hero-card::before {content:none!important;display:none!important}
 header.hero.hero-redesign .hero-card::after {content:none!important;display:none!important}
 header.hero.hero-redesign .hero-copy {position:absolute!important;z-index:2!important;left:6vw!important;right:5vw!important;bottom:52px!important}
 header.hero.hero-redesign .language-switch {z-index:8!important}
 header.hero.hero-redesign .hero-topbar {z-index:5!important}
-@media(max-width:760px){header.hero.hero-redesign .hero-card{height:clamp(390px,58vh,520px)!important}header.hero.hero-redesign .hero-card > img.hero-photo{object-position:54% 48%!important}header.hero.hero-redesign .hero-copy{left:18px!important;right:18px!important;bottom:45px!important}}
+@media(max-width:760px){header.hero.hero-redesign .hero-card{height:clamp(390px,64vh,580px)!important}header.hero.hero-redesign .hero-card > img.hero-photo{object-position:54% 45%!important}header.hero.hero-redesign .hero-copy{left:18px!important;right:18px!important;bottom:45px!important}}
 
 header.hero.hero-redesign .hero-copy {background:rgba(16,35,29,.72);padding:14px 20px;border-radius:4px;width:fit-content;max-width:calc(100% - 36px);text-shadow:0 1px 4px #162720}
+
+/* Full-bleed hero: no gutters, preserve original image file and aspect ratio. */
+header.hero.hero-redesign {width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+header.hero.hero-redesign > .shell {width:100%!important;max-width:none!important;margin:0!important;padding:0!important}
+header.hero.hero-redesign .hero-card {width:100%!important;max-width:none!important;margin:0!important;border:0!important;border-radius:0!important}
+header.hero.hero-redesign .hero-card > img.hero-photo {position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important}
+header.hero.hero-redesign .hero-copy {max-width:calc(100% - 36px);box-sizing:border-box}
 </style>
 </head>
 <body>
