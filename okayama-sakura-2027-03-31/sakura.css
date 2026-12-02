@@ -692,3 +692,17 @@ html[lang=ko] body{font-family:"Noto Sans KR","Apple SD Gothic Neo","Malgun Goth
 html[lang=ko] .hero.hero-redesign h1{font-size:clamp(38px,5.5vw,78px)!important;letter-spacing:-.04em;max-width:850px;}
 html[lang=ko] .overview-events:empty:after{content:"일정 미정";}html[lang=ko] .timeline:empty:after{content:"상세 일정 미정";}
 @media(max-width:760px){.language-switch{top:14px;right:14px}.language-switch a{padding:7px 10px;font-size:12px}.hero-photo{object-position:50% 56%;}html[lang=ko] .hero.hero-redesign h1{font-size:clamp(31px,8vw,44px)!important;max-width:100%;}}
+
+/* Hero v4: a single explicit image layer above the card background.
+   Disable inherited shared-app pseudo backgrounds. */
+.hero.hero-redesign{position:relative!important;isolation:isolate;background:#263d37!important;}
+.hero.hero-redesign::before,.hero.hero-redesign::after{content:none!important;display:none!important;}
+.hero.hero-redesign .shell{position:relative!important;z-index:1!important;}
+.hero.hero-redesign .hero-card,.hero.hero-redesign.has-photo .hero-card{position:relative!important;isolation:isolate;overflow:hidden;background:#263d37!important;}
+.hero.hero-redesign .hero-card>.hero-photo{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;object-position:center 59%!important;z-index:0!important;opacity:1!important;display:block!important;visibility:visible!important;}
+.hero.hero-redesign .hero-card::before{content:none!important;display:none!important;}
+.hero.hero-redesign .hero-card::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(9,24,29,.37),transparent 68%),linear-gradient(180deg,transparent 45%,rgba(9,24,29,.65) 100%);}
+.hero.hero-redesign .hero-copy{position:absolute!important;z-index:2!important;}
+.hero.hero-redesign .hero-topbar{z-index:5!important;}
+.hero.hero-redesign .language-switch{z-index:8!important;}
+@media(max-width:760px){.hero.hero-redesign .hero-card>.hero-photo{object-position:50% 62%!important;}}
