@@ -671,3 +671,9 @@ main.shell{
 .hero.hero-redesign{--hero-image:radial-gradient(ellipse at 85% 12%,#f4bdcf 0%,transparent 38%),radial-gradient(ellipse at 58% 22%,#d492ad 0%,transparent 39%),linear-gradient(135deg,#263d37 12%,#647e6d 50%,#c58fa4 100%);}
 .hero.hero-redesign .hero-card{background:linear-gradient(90deg,rgba(20,43,36,.85),rgba(20,43,36,.12)),var(--hero-image) center/cover no-repeat!important;}
 .overview-events:empty:after{content:'行程待提供';display:block;padding:20px 0;color:#81736e;font-size:13px}.timeline:empty:after{content:'當日行程待提供';display:block;padding:24px;background:#fff;border:1px solid var(--sakura-line);color:#81736e}.overview-day{text-decoration:none}.overview-dayhead{background:#263e36}.overview-day:nth-child(4) .overview-dayhead{background:#654754}.hero.hero-redesign h1{line-height:1.08!important;}
+
+/* Photographic cover — retain a legible title while revealing the castle. */
+.hero.hero-redesign.has-photo .hero-card{background:linear-gradient(180deg,rgba(14,25,30,.05) 25%,rgba(14,25,30,.12) 53%,rgba(14,25,30,.77) 100%),var(--hero-image) center 48%/cover no-repeat!important;}
+.hero.hero-redesign.has-photo .hero-copy{text-shadow:0 2px 20px rgba(0,0,0,.45);}
+.hero.hero-redesign .hero-credit{z-index:6;background:rgba(0,0,0,.48);padding:4px 8px;border-radius:3px;color:#fff!important;font-size:10px;max-width:calc(100% - 28px);text-align:right;}
+@media(max-width:760px){.hero.hero-redesign.has-photo .hero-card{background-position:center,50% 45%!important;}.hero.hero-redesign .hero-credit{right:10px;bottom:7px;font-size:9px}.hero.hero-redesign.has-photo .hero-copy{bottom:48px!important;}}
