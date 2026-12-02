@@ -1,0 +1,673 @@
+/* Tokyo Autumn 2026 — Singapore-template editorial layout */
+:root{
+  --sakura-ink:#17211c;
+  --sakura-deep:#213b35;
+  --sakura-maple:#a74d70;
+  --sakura-gold:#dca9b7;
+  --sakura-paper:#faf5f3;
+  --sakura-line:#e2ddd2;
+}
+body{
+  background:var(--sakura-paper);
+  color:var(--sakura-ink);
+  font-family:"Noto Sans TC","PingFang TC",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.shell{max-width:1120px;padding-left:28px;padding-right:28px}
+
+/* Hero */
+.hero.hero-redesign{
+  padding:0!important;
+  background:var(--sakura-deep)!important;
+  color:#fff!important;
+}
+.hero.hero-redesign .shell{
+  max-width:none!important;
+  padding:0!important;
+}
+.hero-topbar{
+  position:absolute;
+  top:22px;left:28px;z-index:5;
+  margin:0;
+}
+.hero.hero-redesign .back{
+  background:rgba(16,35,29,.70)!important;
+  color:#fff!important;
+  border:1px solid rgba(255,255,255,.24)!important;
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  padding:9px 14px!important;
+  letter-spacing:.03em;
+}
+.hero-card{
+  height:min(72vh,720px)!important;
+  min-height:520px;
+  border-radius:0!important;
+  box-shadow:none!important;
+  background:
+    linear-gradient(90deg,rgba(16,35,29,.72) 0%,rgba(38,44,31,.34) 43%,rgba(70,36,28,.08) 70%),
+    linear-gradient(180deg,rgba(0,0,0,.04) 35%,rgba(16,35,29,.72) 100%),
+    var(--hero-image) center 48%/cover no-repeat!important;
+}
+.hero-copy{
+  left:max(6vw,40px)!important;
+  right:40px!important;
+  bottom:64px!important;
+  max-width:850px;
+}
+.hero.hero-redesign .eyebrow{
+  color:#ffd8e2!important;
+  font-size:12px!important;
+  letter-spacing:.34em!important;
+  font-weight:800;
+}
+.hero.hero-redesign .eyebrow:before{
+  content:"";
+  display:inline-block;
+  width:42px;height:1px;
+  margin-right:12px;
+  vertical-align:middle;
+  background:#ffd8e2;
+}
+.hero.hero-redesign h1{
+  margin:12px 0 14px!important;
+  font-size:clamp(54px,7.5vw,104px)!important;
+  line-height:.93!important;
+  letter-spacing:-.055em!important;
+  font-weight:900;
+  max-width:900px;
+}
+.hero.hero-redesign #trip-subtitle{
+  font-size:16px!important;
+  letter-spacing:.13em;
+  color:rgba(255,255,255,.82)!important;
+}
+.hero.hero-redesign .hero-credit{
+  position:absolute;
+  right:20px;
+  bottom:14px;
+  color:rgba(255,255,255,.62)!important;
+}
+
+/* Booking overview */
+.summary-wrap{
+  background:var(--sakura-deep);
+  padding:0 0 26px;
+}
+.summary-wrap .shell{max-width:1120px}
+.summary-wrap .summary{
+  transform:translateY(-20px);
+  grid-template-columns:repeat(4,minmax(0,1fr))!important;
+  gap:12px!important;
+}
+.summary-wrap .summary .box{
+  border-radius:4px!important;
+  border:1px solid rgba(255,255,255,.12)!important;
+  background:rgba(255,255,255,.96)!important;
+  padding:16px 17px!important;
+  min-height:92px!important;
+  box-shadow:0 12px 28px rgba(0,0,0,.12)!important;
+}
+.summary-wrap .summary small{
+  color:#7b817b!important;
+  letter-spacing:.14em;
+}
+.summary-wrap .summary strong{
+  margin-top:5px;
+  font-family:"Noto Serif TC","Noto Sans TC",sans-serif;
+  font-size:16px!important;
+  line-height:1.35!important;
+}
+
+/* Sticky section nav */
+.daynav{
+  top:0;
+  background:rgba(16,35,29,.96);
+  border-bottom:1px solid rgba(255,255,255,.1);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+}
+.daynav .inner{
+  max-width:1120px;
+  padding:0 28px;
+  gap:0;
+}
+.daypill{
+  border:0;
+  border-radius:0;
+  background:transparent;
+  color:#99aaa2;
+  padding:15px 22px 13px;
+  border-bottom:2px solid transparent;
+}
+.daypill .dow{
+  color:#82958c;
+  letter-spacing:.16em;
+}
+.daypill .date{font-size:13px}
+.daypill.active{
+  background:transparent;
+  color:#fff;
+  border-bottom-color:#dca9b7;
+}
+.daypill.active .dow{color:#dca9b7}
+.daypill.active .date{color:#fff}
+
+/* Main */
+main.shell{
+  max-width:1120px;
+  padding-top:44px;
+}
+.day.single-day{padding:0 0 42px}
+.dayhead{
+  align-items:flex-start;
+  border-bottom:1px solid var(--sakura-line);
+  padding-bottom:20px;
+  margin-bottom:22px;
+}
+.kicker{
+  color:var(--sakura-maple);
+  font-size:11px;
+  letter-spacing:.26em;
+}
+.day h2{
+  font-family:"Noto Serif TC","Noto Sans TC",sans-serif;
+  font-size:clamp(34px,4.5vw,56px);
+  line-height:1.05;
+  margin-top:7px;
+  letter-spacing:-.035em;
+}
+.daynum{
+  font-size:78px;
+  color:#d9d4c9;
+  line-height:.8;
+  font-weight:800;
+}
+.intro{
+  max-width:760px;
+  font-size:15px;
+  color:#6d746f;
+  margin-bottom:24px;
+}
+
+/* Timeline */
+.timeline{max-width:900px}
+.row{
+  grid-template-columns:88px 24px minmax(0,1fr);
+  gap:10px;
+}
+.row + .row{margin-top:14px}
+.time{
+  font-size:15px;
+  letter-spacing:.01em;
+  color:#39453f;
+  padding-top:18px;
+}
+.rail:before{
+  left:11px;
+  width:1px;
+  background:#cfc9bd;
+}
+.dot{
+  margin-top:21px;
+  width:14px;height:14px;
+  background:var(--sakura-maple);
+  border:3px solid var(--sakura-paper);
+}
+.move .dot{background:#a74d70}
+.card{
+  border-radius:4px;
+  border:1px solid var(--sakura-line);
+  box-shadow:none;
+  background:#fff;
+}
+.cardbody{padding:18px 20px}
+.title{
+  font-family:"Noto Serif TC","Noto Sans TC",sans-serif;
+  font-size:19px;
+  font-weight:700;
+}
+.desc{
+  font-size:14px;
+  color:#707872;
+  margin-top:7px;
+  line-height:1.7;
+}
+.move .card{
+  background:#f0f5f1;
+  border-color:#d4e0d8;
+}
+.mode{
+  border-radius:2px;
+  background:#954263;
+  letter-spacing:.08em;
+}
+.dest{
+  border-radius:2px;
+  border-left:3px solid #a74d70;
+}
+
+/* Cost / tickets */
+.budgethero{
+  border-radius:4px;
+  background:linear-gradient(135deg,#090909,#244438);
+  padding:28px;
+}
+.budgethero strong{font-size:52px}
+.budgetgroup,.budgetnotes{
+  border-radius:4px;
+  box-shadow:none;
+}
+.ticket{
+  border-radius:4px;
+  background:#14231d;
+}
+.wallet h2{
+  font-family:"Noto Serif TC","Noto Sans TC",sans-serif;
+  font-size:36px;
+}
+.footer{
+  border-top:1px solid var(--sakura-line);
+  margin-top:38px;
+  padding-top:24px;
+}
+
+/* Desktop: keep the bottom bar discreet */
+.bottom{
+  background:rgba(246,244,238,.96);
+  border-top:1px solid var(--sakura-line);
+}
+.nav.active{background:#e8e4da;border-radius:4px}
+
+@media(max-width:760px){
+  .shell{padding-left:16px;padding-right:16px}
+  .hero-card{
+    height:58vh!important;
+    min-height:430px;
+  }
+  .hero-topbar{top:14px;left:14px}
+  .hero-copy{
+    left:18px!important;
+    right:18px!important;
+    bottom:34px!important;
+  }
+  .hero.hero-redesign h1{
+    font-size:44px!important;
+    max-width:340px;
+  }
+  .hero.hero-redesign #trip-subtitle{
+    font-size:12px!important;
+    letter-spacing:.06em;
+  }
+  .summary-wrap{padding-bottom:10px}
+  .summary-wrap .shell{padding:0 14px}
+  .summary-wrap .summary{
+    transform:translateY(-12px);
+    display:flex!important;
+    overflow-x:auto!important;
+    padding-bottom:3px;
+  }
+  .summary-wrap .summary .box{
+    flex:0 0 218px!important;
+    min-width:218px!important;
+    min-height:86px!important;
+  }
+  .daynav .inner{padding:0 8px}
+  .daypill{padding:12px 14px 10px}
+  main.shell{padding-top:30px}
+  .daynum{font-size:52px}
+  .day h2{font-size:34px}
+  .row{grid-template-columns:58px 16px minmax(0,1fr)}
+  .time{font-size:13px;padding-top:17px}
+  .rail:before{left:7px}
+  .dot{width:12px;height:12px;margin-top:20px}
+  .cardbody{padding:15px 16px}
+  .title{font-size:17px}
+}
+
+
+/* itinerary overview — timetable x tab hybrid */
+.trip-overview{padding:0 0 54px}
+.overview-heading{
+  display:flex;justify-content:space-between;gap:28px;align-items:flex-end;
+  border-bottom:1px solid var(--sakura-line);padding-bottom:20px;margin-bottom:24px;
+}
+.overview-heading h2{
+  margin:6px 0 0;font-family:"Noto Serif TC","Noto Sans TC",sans-serif;
+  font-size:clamp(36px,5vw,58px);line-height:1;letter-spacing:-.045em;
+}
+.overview-heading p{margin:0;max-width:390px;color:#707872;font-size:14px;line-height:1.7}
+.overview-grid{
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));
+  border:1px solid var(--sakura-line);background:#fff;
+}
+.overview-day{
+  min-width:0;display:flex;flex-direction:column;color:var(--sakura-ink);
+  border-right:1px solid var(--sakura-line);transition:background .2s ease,transform .2s ease;
+}
+.overview-day:last-child{border-right:0}
+.overview-day:hover{background:#fff8f5}
+.overview-dayhead{
+  padding:17px 16px 15px;min-height:130px;background:#111111;color:#fff;
+  border-bottom:3px solid var(--sakura-gold);
+}
+.overview-day:nth-child(2) .overview-dayhead,
+.overview-day:nth-child(3) .overview-dayhead{background:#213c30}
+.overview-day:nth-child(4) .overview-dayhead{background:#3c3428}
+.overview-day:nth-child(5) .overview-dayhead{background:#744960}
+.overview-dayhead small{
+  display:block;color:#ffd8e2;font-size:9px;letter-spacing:.16em;font-weight:800;
+}
+.overview-dayhead strong{
+  display:block;margin-top:8px;font-size:24px;line-height:1;letter-spacing:-.03em;
+}
+.overview-dayhead h3{
+  margin:12px 0 0;font-family:"Noto Serif TC","Noto Sans TC",sans-serif;
+  font-size:15px;line-height:1.45;font-weight:700;
+}
+.overview-events{flex:1;padding:4px 14px 8px}
+.overview-event{
+  position:relative;padding:14px 0 14px 16px;border-bottom:1px solid #eee9df;
+}
+.overview-event:last-child{border-bottom:0}
+.overview-event:before{
+  content:"";position:absolute;left:0;top:19px;width:6px;height:6px;border-radius:50%;
+  background:var(--sakura-maple);
+}
+.overview-event span{
+  display:block;color:#8b8174;font-size:9px;font-weight:800;letter-spacing:.08em;
+}
+.overview-event b{
+  display:block;margin-top:4px;font-size:13px;line-height:1.5;font-weight:700;
+}
+.overview-event em{
+  display:inline-block;margin-top:5px;padding:2px 5px;background:#e7eee9;color:#355746;
+  font-size:8px;font-style:normal;font-weight:800;letter-spacing:.08em;
+}
+.overview-open{
+  margin-top:auto;padding:12px 14px;border-top:1px solid var(--sakura-line);
+  color:#954263;font-size:10px;font-weight:800;letter-spacing:.03em;
+}
+.bottomin{
+  display:flex!important;grid-template-columns:none!important;overflow-x:auto;scrollbar-width:none;
+  max-width:780px;
+}
+.bottomin::-webkit-scrollbar{display:none}
+.bottom .nav{flex:0 0 82px}
+
+@media(max-width:900px){
+  .overview-grid{
+    grid-template-columns:repeat(5,210px);overflow-x:auto;scroll-snap-type:x proximity;
+  }
+  .overview-day{scroll-snap-align:start}
+}
+@media(max-width:620px){
+  .overview-heading{display:block}
+  .overview-heading p{margin-top:12px}
+  .overview-grid{
+    margin-left:-16px;margin-right:-16px;
+    grid-template-columns:repeat(5,78vw);
+    border-left:0;border-right:0;
+  }
+  .overview-dayhead{min-height:116px}
+}
+
+/* Expense categories in the trip home summary */
+.summary-wrap .summary{grid-template-columns:repeat(5,minmax(0,1fr))!important}
+.cost-summary-card{display:block;color:inherit;text-decoration:none}
+.summary-wrap .cost-summary-card small{font-size:15px;font-weight:800;color:#954263!important}
+.summary-wrap .cost-summary-card strong{font-family:inherit;font-size:23px!important;white-space:nowrap}
+.cost-summary-desc{display:block;margin-top:6px;color:#64748b;font-size:12px}
+.cost-summary-card:hover{outline:2px solid #dca9b7}
+.cost-summary-card:focus-visible{outline:3px solid #dca9b7;outline-offset:3px}
+.cost-summary-footer{grid-column:1/-1;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;color:#fff;font-size:13px;padding:3px 2px}
+.cost-summary-footer a{color:inherit;text-decoration:none}
+.cost-summary-footer b{font-size:19px;margin-left:6px}
+.budgetgroup[id]{scroll-margin-top:110px}
+@media(max-width:760px){
+  .summary-wrap .summary{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;overflow:visible!important}
+  .summary-wrap .summary .cost-summary-card{min-width:0!important;min-height:94px!important}
+  .cost-summary-card:nth-child(5){grid-column:1/-1}
+  .cost-summary-footer{font-size:12px;padding-top:6px}
+}
+
+/* Responsive expense summary: prevent inherited carousel sizing and amount overflow */
+.summary-wrap .summary{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;overflow:visible!important;gap:10px!important;align-items:stretch}
+.summary-wrap .summary .cost-summary-card{box-sizing:border-box;min-width:0!important;width:auto!important;max-width:100%;min-height:108px;display:flex;flex-direction:column;justify-content:center;padding:14px 12px!important;overflow:hidden}
+.summary-wrap .cost-summary-card strong{font-size:clamp(14px,1.8vw,22px)!important;line-height:1.35;white-space:normal!important;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.summary-wrap .cost-summary-desc{line-height:1.4;overflow-wrap:anywhere}
+.summary-wrap .cost-summary-footer{min-width:0;align-items:center;line-height:1.6}
+@media(max-width:900px){.summary-wrap .summary{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(max-width:620px){.summary-wrap .summary{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:9px!important}.summary-wrap .summary .cost-summary-card{min-height:100px!important;padding:13px 11px!important}.summary-wrap .cost-summary-card strong{font-size:clamp(16px,4.5vw,21px)!important}.summary-wrap .cost-summary-card:nth-child(5){grid-column:auto}.summary-wrap .cost-summary-footer{grid-column:1/-1;display:block}.summary-wrap .cost-summary-footer a{display:block;margin:4px 0}.summary-wrap .cost-summary-footer b{font-size:18px}}
+@media(max-width:350px){.summary-wrap .summary{grid-template-columns:1fr!important}.summary-wrap .summary .cost-summary-card{min-height:84px!important}}
+
+/* Six expense categories: balanced grid */
+@media(min-width:901px){.summary-wrap .summary{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media(min-width:621px) and (max-width:900px){.summary-wrap .summary{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+
+/* Friendly category illustrations */
+.summary-wrap .summary .cost-summary-card{position:relative;padding-right:54px!important}
+.summary-wrap .cost-summary-icon{position:absolute;right:12px;top:12px;width:38px;height:38px;display:grid;place-items:center;border-radius:13px;background:#f2eee3;font-size:23px;line-height:1;box-shadow:inset 0 0 0 1px rgba(192,76,45,.07)}
+.summary-wrap .cost-summary-card:nth-child(2) .cost-summary-icon{background:#f7ede9}
+.summary-wrap .cost-summary-card:nth-child(3) .cost-summary-icon{background:#eef3ef}
+.summary-wrap .cost-summary-card:nth-child(4) .cost-summary-icon{background:#edf3e8}
+.summary-wrap .cost-summary-card:nth-child(5) .cost-summary-icon{background:#f6efe2}
+.summary-wrap .cost-summary-card:nth-child(6) .cost-summary-icon{background:#f0ece8}
+@media(max-width:620px){.summary-wrap .summary .cost-summary-card{padding-right:46px!important}.summary-wrap .cost-summary-icon{right:9px;top:10px;width:32px;height:32px;font-size:20px}}
+
+
+/* v11 — Tickets & Bookings responsive polish */
+.wallet{
+  width:100%;
+  max-width:1040px;
+  margin:0 auto;
+  padding:8px 0 48px;
+}
+.wallet h2{
+  margin:0 0 22px;
+  padding:0 4px;
+  font-size:clamp(38px,4.2vw,58px);
+  line-height:1.02;
+  letter-spacing:-.045em;
+}
+.walletgrid{
+  display:grid;
+  gap:18px;
+}
+.ticket,
+.ticket-expand{
+  box-sizing:border-box;
+  width:100%;
+  border-radius:14px;
+  overflow:hidden;
+  border:1px solid rgba(255,255,255,.08);
+  background:#213b35;
+  box-shadow:0 8px 24px rgba(18,35,29,.08);
+}
+.ticket-expand{
+  padding:0!important;
+}
+.ticket-expand summary{
+  box-sizing:border-box;
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:22px;
+  padding:22px 26px!important;
+}
+.ticket-expand summary>div{
+  min-width:0;
+  flex:1 1 auto;
+}
+.ticket-expand summary small{
+  display:block;
+  margin:0 0 8px;
+  font-size:11px;
+  letter-spacing:.12em;
+}
+.ticket-expand summary b{
+  display:block;
+  margin:0;
+  font-size:20px;
+  line-height:1.35;
+  overflow-wrap:anywhere;
+}
+.ticket-expand summary .meta{
+  margin-top:8px;
+  font-size:14px;
+  line-height:1.55;
+  overflow-wrap:anywhere;
+}
+.ticket-expand .tapmore{
+  margin-top:11px;
+  font-size:11px;
+}
+.ticket-expand .chevron{
+  flex:0 0 auto;
+  margin-top:18px;
+  margin-right:2px;
+}
+.bookingdetail.dark{
+  box-sizing:border-box;
+  margin:0!important;
+  padding:8px 26px 16px!important;
+  border-top:1px solid rgba(255,255,255,.10);
+  background:#17191d;
+}
+.bookingdetail.dark .detailrow{
+  display:grid;
+  grid-template-columns:minmax(130px,180px) minmax(0,1fr);
+  gap:22px;
+  align-items:start;
+  padding:15px 0;
+  border-bottom:1px dashed #30343a;
+}
+.bookingdetail.dark .detailrow:last-of-type{
+  border-bottom:0;
+}
+.bookingdetail.dark .detailrow span{
+  font-size:13px;
+  line-height:1.55;
+  color:#9aa5af;
+}
+.bookingdetail.dark .detailrow b{
+  min-width:0;
+  margin:0;
+  font-size:14px;
+  line-height:1.55;
+  text-align:right;
+  color:#fff;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+.bookingdetail.dark .detailnote{
+  margin:8px 0 0;
+  padding:14px 16px;
+  border-radius:10px;
+  background:rgba(255,255,255,.045);
+  color:#bcc4ca;
+  font-size:12.5px;
+  line-height:1.65;
+}
+
+/* Medium screens / tablets */
+@media (max-width:900px){
+  .wallet{
+    max-width:760px;
+  }
+  .ticket-expand summary{
+    padding:20px 20px!important;
+  }
+  .bookingdetail.dark{
+    padding:6px 20px 14px!important;
+  }
+  .bookingdetail.dark .detailrow{
+    grid-template-columns:145px minmax(0,1fr);
+    gap:16px;
+  }
+}
+
+/* Mobile: stack labels over values; no edge-hugging content */
+@media (max-width:620px){
+  .wallet{
+    max-width:none;
+    padding:4px 0 38px;
+  }
+  .wallet h2{
+    margin-bottom:16px;
+    padding:0 2px;
+    font-size:34px;
+  }
+  .walletgrid{
+    gap:13px;
+  }
+  .ticket,
+  .ticket-expand{
+    border-radius:12px;
+  }
+  .ticket-expand summary{
+    gap:12px;
+    padding:18px 17px!important;
+  }
+  .ticket-expand summary small{
+    font-size:10px;
+    margin-bottom:6px;
+  }
+  .ticket-expand summary b{
+    font-size:18px;
+    line-height:1.4;
+  }
+  .ticket-expand summary .meta{
+    margin-top:7px;
+    font-size:13px;
+    line-height:1.5;
+  }
+  .ticket-expand .tapmore{
+    margin-top:9px;
+    font-size:10px;
+  }
+  .ticket-expand .chevron{
+    margin-top:15px;
+    font-size:20px;
+  }
+  .bookingdetail.dark{
+    padding:7px 17px 15px!important;
+  }
+  .bookingdetail.dark .detailrow{
+    display:block;
+    padding:13px 0;
+  }
+  .bookingdetail.dark .detailrow span{
+    display:block;
+    margin-bottom:5px;
+    font-size:11px;
+    font-weight:700;
+    letter-spacing:.02em;
+  }
+  .bookingdetail.dark .detailrow b{
+    display:block;
+    text-align:left;
+    font-size:14px;
+    line-height:1.55;
+  }
+  .bookingdetail.dark .detailnote{
+    margin-top:7px;
+    padding:12px 13px;
+    font-size:12px;
+  }
+}
+
+/* Very small phones */
+@media (max-width:360px){
+  .ticket-expand summary{
+    padding:16px 14px!important;
+  }
+  .bookingdetail.dark{
+    padding-left:14px!important;
+    padding-right:14px!important;
+  }
+}
+
+/* Spring edition: original abstract blossom cover, no external image required. */
+.hero.hero-redesign{--hero-image:radial-gradient(ellipse at 85% 12%,#f4bdcf 0%,transparent 38%),radial-gradient(ellipse at 58% 22%,#d492ad 0%,transparent 39%),linear-gradient(135deg,#263d37 12%,#647e6d 50%,#c58fa4 100%);}
+.hero.hero-redesign .hero-card{background:linear-gradient(90deg,rgba(20,43,36,.85),rgba(20,43,36,.12)),var(--hero-image) center/cover no-repeat!important;}
+.overview-events:empty:after{content:'行程待提供';display:block;padding:20px 0;color:#81736e;font-size:13px}.timeline:empty:after{content:'當日行程待提供';display:block;padding:24px;background:#fff;border:1px solid var(--sakura-line);color:#81736e}.overview-day{text-decoration:none}.overview-dayhead{background:#263e36}.overview-day:nth-child(4) .overview-dayhead{background:#654754}.hero.hero-redesign h1{line-height:1.08!important;}
