@@ -1,0 +1,76 @@
+{
+  "title": "賞櫻孝親之旅",
+  "subtitle": "2027/03/31–04/04｜5天4夜",
+  "eyebrow": "OKAYAMA · SAKURA 2027",
+  "dateLabel": "2027/03/31–04/04",
+  "durationLabel": "5天4夜",
+  "tripType": "multi_day",
+  "summary": [],
+  "days": [
+    {
+      "date": "03/31",
+      "dow": "週三",
+      "short": "Day 1",
+      "title": "行程待提供",
+      "items": [],
+      "alerts": []
+    },
+    {
+      "date": "04/01",
+      "dow": "週四",
+      "short": "Day 2",
+      "title": "行程待提供",
+      "items": [],
+      "alerts": []
+    },
+    {
+      "date": "04/02",
+      "dow": "週五",
+      "short": "Day 3",
+      "title": "行程待提供",
+      "items": [],
+      "alerts": []
+    },
+    {
+      "date": "04/03",
+      "dow": "週六",
+      "short": "Day 4",
+      "title": "行程待提供",
+      "items": [],
+      "alerts": []
+    },
+    {
+      "date": "04/04",
+      "dow": "週日",
+      "short": "Day 5",
+      "title": "行程待提供",
+      "items": [],
+      "alerts": []
+    }
+  ],
+  "budget": {
+    "items": []
+  },
+  "wallet": [
+    {
+      "type": "FLIGHTS",
+      "title": "機票",
+      "meta": "待提供"
+    },
+    {
+      "type": "STAY",
+      "title": "住宿",
+      "meta": "待提供"
+    },
+    {
+      "type": "TRANSPORT",
+      "title": "租車與交通",
+      "meta": "待提供"
+    },
+    {
+      "type": "TICKETS",
+      "title": "景點與預約",
+      "meta": "待提供"
+    }
+  ]
+}
