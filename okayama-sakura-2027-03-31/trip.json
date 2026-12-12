@@ -357,14 +357,59 @@
     }
   ],
   "budget": {
-    "items": []
+    "people": 9,
+    "items": [
+      {
+        "label": "虎航機票｜訂單 A（3人）",
+        "status": "confirmed",
+        "twd": 45694,
+        "note": "Trip.com 1616336295856263；票價 33,549＋稅費 6,648＋託運行李保障 166＋座位選擇 2,202＋託運行李費 3,129；乘客 CHANG CHI YUAN、CHANG HO HSI、CHANG HO RUI",
+        "category": "transport"
+      },
+      {
+        "label": "虎航機票｜訂單 B（3人）",
+        "status": "confirmed",
+        "twd": 64448,
+        "note": "Trip.com 1616336299121095；票價 38,913＋稅費 6,825＋託運行李保障 332＋座位選擇 2,328＋託運行李費 6,258＋TripFlex EasyCancel & Change 9,792；乘客 LENG CHUN HUI、JOU PAY FANG、LENG YU LI",
+        "category": "transport"
+      }
+    ],
+    "notes": [
+      "機票合計 NT$110,142（6 位乘客已出票）；全團 7大2小共 9 人，尚有 3 人未訂票。"
+    ]
   },
   "wallet": [
     {
-      "type": "FLIGHTS",
-      "title": "往返岡山機場",
-      "meta": "3/31 約15:00抵達｜4/4 13:00起飛",
-      "note": "依使用者提供的時間暫排，航班號待提供。"
+      "type": "FLIGHT",
+      "title": "虎航 IT214 / IT215",
+      "meta": "3/31–4/4 · 6人已出票 · 經濟艙",
+      "details": [
+        {
+          "label": "去程",
+          "value": "3/31 11:30｜IT214｜桃園 T1 → 岡山桃太郎｜15:05 抵達"
+        },
+        {
+          "label": "回程",
+          "value": "4/4 15:55｜IT215｜岡山桃太郎 → 桃園 T1｜17:40 抵達"
+        },
+        {
+          "label": "訂單 A",
+          "value": "Trip.com 1616336295856263｜CHANG CHI YUAN、CHANG HO HSI、CHANG HO RUI｜NT$45,694"
+        },
+        {
+          "label": "訂單 B",
+          "value": "Trip.com 1616336299121095｜LENG CHUN HUI、JOU PAY FANG、LENG YU LI｜NT$64,448"
+        },
+        {
+          "label": "機票合計",
+          "value": "NT$110,142（6 位乘客）"
+        },
+        {
+          "label": "待訂",
+          "value": "全團 7大2小共 9 人，尚有 3 人未訂票"
+        }
+      ],
+      "note": "2026-12-12 訂購（訂購人 CHANG CHI YUAN），兩筆訂單皆已出票；TripFlex EasyCancel & Change 僅訂單 B 包含（NT$9,792）。"
     },
     {
       "type": "STAY",
