@@ -372,10 +372,18 @@
         "twd": 64448,
         "note": "Trip.com 1616336299121095；票價 38,913＋稅費 6,825＋託運行李保障 332＋座位選擇 2,328＋託運行李費 6,258＋TripFlex EasyCancel & Change 9,792；乘客 LENG CHUN HUI、JOU PAY FANG、LENG YU LI",
         "category": "transport"
+      },
+      {
+        "label": "Shiki&Kura 住宿｜4晚",
+        "status": "confirmed",
+        "twd": 74641,
+        "note": "Airbnb 確認碼 HM2EXHWPMN；分期付款，餘額 NT$74,641 將於 2027-03-09 以 Mastercard 扣款；總價以 Airbnb 訂單為準（確認信僅列此筆排程金額）",
+        "category": "lodging"
       }
     ],
     "notes": [
-      "機票合計 NT$110,142（6 位乘客已出票）；全團 7大2小共 9 人，尚有 3 人未訂票。"
+      "機票合計 NT$110,142（6 位乘客已出票）；全團 7大2小共 9 人，尚有 3 人未訂票。",
+      "住宿 Shiki&Kura（Airbnb HM2EXHWPMN）：餘額 NT$74,641 將於 2027-03-09 扣款；總價以 Airbnb 訂單為準。"
     ]
   },
   "wallet": [
@@ -413,9 +421,55 @@
     },
     {
       "type": "STAY",
-      "title": "倉敷 Airbnb",
-      "meta": "3/31–4/4｜4晚｜7大2小",
-      "note": "四晚同一據點，公開網站僅記區域；正式入住資訊待提供。"
+      "title": "Shiki&Kura（倉敷・黑崎）",
+      "meta": "3/31–4/4｜4晚｜9人（7大2小）｜確認碼 HM2EXHWPMN",
+      "details": [
+        {
+          "label": "Airbnb 確認碼",
+          "value": "HM2EXHWPMN"
+        },
+        {
+          "label": "房源",
+          "value": "Shiki&Kura（房東 Wherely，整套房子）｜https://www.airbnb.com.tw/rooms/754725739151155844"
+        },
+        {
+          "label": "地址",
+          "value": "〒710-0014 岡山縣倉敷市黑崎 196 號（196 Kurosaki, Kurashiki, Okayama）"
+        },
+        {
+          "label": "位置",
+          "value": "座標 34.6025504, 133.7909387；Plus Code JQ2R+Q9 倉敷市"
+        },
+        {
+          "label": "入住",
+          "value": "3/31 15:00–22:00｜無人入住、智慧鎖"
+        },
+        {
+          "label": "退房",
+          "value": "4/4 12:00 前"
+        },
+        {
+          "label": "人數",
+          "value": "9 人（7 名成人 + 2 名兒童）"
+        },
+        {
+          "label": "停車",
+          "value": "附停車場可停 6 台"
+        },
+        {
+          "label": "路線警告",
+          "value": "周邊道路狹窄，必須依房東路線指引前往：Google 地圖搜尋「Shiki&Kura Parking」，路線圖 https://drive.google.com/file/d/1ltCg6Cnj4BUVaeo7xxrNOX0z0DJXs2Wr/view ；勿用一般導航亂帶"
+        },
+        {
+          "label": "房東電話",
+          "value": "080-3731-1656"
+        },
+        {
+          "label": "待付餘額",
+          "value": "NT$74,641，排定 2027-03-09 以 Mastercard 扣款"
+        }
+      ],
+      "note": "無人入住：大門智慧鎖密碼將於入住前一天由房東寄送。待辦：房東依法需收集全員（含兒童）護照照片，請於入住前提供。公開網站僅記區域，完整地址僅列於此卡。"
     },
     {
       "type": "TRANSPORT",
